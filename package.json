@@ -1,0 +1,15 @@
+{
+  "name": "teneffus",
+  "version": "1.0.0",
+  "description": "1-4. sınıflar için akıllı tahta oyunları",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "@fontsource-variable/baloo-2": "^6.0.1",
+    "@fontsource/andika": "^6.0.1",
+    "@iconify-json/fluent-emoji": "^1.2.7"
+  },
+  "private": true
+}
